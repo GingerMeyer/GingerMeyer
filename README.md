@@ -1,16 +1,20 @@
-## Hi there 👋
+# Sup, I'm GingerMeyer
 
-<!--
-**GingerMeyer/GingerMeyer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer · Chasing good abstractions
 
-Here are some ideas to get you started:
+**What do you work with?**
+R, Kotlin & Android, JavaScript & React, Haskell, TypeScript & React.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a software developer. Code and coffee. Based in Fukuoka Japan.
+
+**What do you do outside of code?**
+Never far from digital art. Weekends are for side projects and long walks.
+
+**Which languages do you speak?**
+Speaks Croatian, Indonesian & a bit of Romanian.
+
+**What are you interested in?**
+Mostly APIs and Linux.
+
+_Thanks for stopping by!_
